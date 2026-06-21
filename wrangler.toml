@@ -1,0 +1,8 @@
+name = "tempmail-worker"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+
+[[d1_databases]]
+binding = "tempmail_db"
+database_name = "tempmail-db"
+database_id = "da867240-18c2-47f0-aa91-5b49c09e3305"

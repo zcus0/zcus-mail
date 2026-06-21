@@ -1,0 +1,36 @@
+# Copy file ini ke .dev.vars lalu isi nilainya
+# Wrangler local dev akan baca dari .dev.vars
+
+# Admin bootstrap (wajib untuk admin pertama)
+BOOTSTRAP_ADMIN_EMAIL=admin@example.com
+BOOTSTRAP_ADMIN_USERNAME=admin
+BOOTSTRAP_ADMIN_PASSWORD=CHANGE_ME_STRONG_PASSWORD
+
+# Legacy admin login (opsional, kompatibilitas lama)
+ADMIN_PASSWORD=
+
+# API key static (opsional, kalau kosong pakai generated key dari admin panel)
+API_KEY=
+
+# Cloudflare API untuk sync/add domain otomatis
+CF_API_TOKEN=
+CF_ZONE_ID=
+CF_WORKER_NAME=tempmail-worker
+
+# OAuth Google
+GOOGLE_CLIENT_ID=
+GOOGLE_CLIENT_SECRET=
+GOOGLE_REDIRECT_URI=https://your-worker-domain/auth/callback/google
+
+# OAuth GitHub
+GITHUB_CLIENT_ID=
+GITHUB_CLIENT_SECRET=
+GITHUB_REDIRECT_URI=https://your-worker-domain/auth/callback/github
+
+# OAuth Discord
+DISCORD_CLIENT_ID=
+DISCORD_CLIENT_SECRET=
+DISCORD_REDIRECT_URI=https://your-worker-domain/auth/callback/discord
+
+# Session hardening (opsional)
+SESSION_SECRET=CHANGE_ME_RANDOM_LONG_SECRET

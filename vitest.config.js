@@ -5,6 +5,10 @@ export default defineWorkersConfig({
 		poolOptions: {
 			workers: {
 				wrangler: { configPath: "./wrangler.jsonc" },
+				remoteBindings: false,
+				miniflare: {
+					d1Databases: { tempmail_db: "tempmail-db" },
+				},
 			},
 		},
 	},

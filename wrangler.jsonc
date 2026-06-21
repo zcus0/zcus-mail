@@ -8,12 +8,23 @@
 	"main": "src/index.js",
 	"compatibility_date": "2026-05-20",
 	"observability": {
-		"enabled": true
+		"enabled": false
 	},
-	"upload_source_maps": true,
+	"upload_source_maps": false,
 	"compatibility_flags": [
 		"nodejs_compat"
-	]
+	],
+	"d1_databases": [
+		{
+			"binding": "tempmail_db",
+			"database_name": "tempmail-db",
+			"database_id": "da867240-18c2-47f0-aa91-5b49c09e3305",
+			"remote": true
+		}
+	],
+	"vars": {
+		"CF_WORKER_NAME": "tempmail-worker"
+	}
 	/**
 	 * Smart Placement
 	 * https://developers.cloudflare.com/workers/configuration/smart-placement/#smart-placement
